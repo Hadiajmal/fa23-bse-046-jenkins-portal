@@ -26,7 +26,7 @@ def valid_url(u):
     p = urlparse(u or "")
     return p.scheme in ("http", "https") and bool(p.netloc) and "." in p.netloc
 def validate(d):
-    labels = {"name": "name", "reg_no": "reg no",
+    labels = {"name": "name", "reg_no": "registration number",
               "title": "assignment title", "url": "submission URL"}
     for f in labels:
         if not (d.get(f) or "").strip():
